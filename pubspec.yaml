@@ -1,0 +1,46 @@
+name: bike_enquiry_app
+description: A Bike Enquiry Management App built with Flutter
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  
+  # Charts
+  fl_chart: ^0.66.0
+  
+  # Networking & Connectivity
+  connectivity_plus: ^5.0.2
+  
+  # Notifications
+#  flutter_local_notifications: ^16.3.0
+  
+
+  # UI Components
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.6
+  
+  # Utils
+  uuid: ^4.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  uses-material-design: true
